@@ -1,4 +1,4 @@
-![mdxxl](assets/profile-header.png)
+![mdxxl](assets/profile-header-animated.png)
 
 <p align="center">
   <img src="assets/python.svg" width="40" height="40" alt="Python"> &nbsp;
